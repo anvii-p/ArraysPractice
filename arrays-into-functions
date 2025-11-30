@@ -1,0 +1,27 @@
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            // Create an array of integers
+            int[] numbers = { 5, 10, 15, 20 };
+
+            // Pass the array to a function
+            int sum = SumArray(numbers);
+
+            // Output the result
+            Console.WriteLine("SUM: " + sum);
+        }
+
+        // Function that takes an array as an argument
+        static int SumArray(int[] arr)
+        {
+            int total = 0;
+            foreach (int number in arr)
+            {
+                total += number;
+            }
+            return total;
+        }
+    }
+    
+}
